@@ -35,7 +35,7 @@ I am passionate about exploring the intersection of engineering, healthcare, tec
 This repository will document my learning progress, experiments, programming exercises, projects and research explorations throughout my undergraduate journey.
 
 ## 🌐 Connect With Me
-- LinkedIn: [Add your LinkedIn profile URL]
-- GitHub: [Add your GitHub profile URL]
+- LinkedIn: www.linkedin.com/in/gugan-kalpana-murugesan-972559355
+- GitHub: 
 
 **Learning today, innovating for better healthcare tomorrow!**
