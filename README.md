@@ -36,6 +36,6 @@ This repository will document my learning progress, experiments, programming exe
 
 ## 🌐 Connect With Me
 - LinkedIn: www.linkedin.com/in/gugan-kalpana-murugesan-972559355
-- GitHub: 
+- GitHub: https://github.com/GUGANKM
 
 **Learning today, innovating for better healthcare tomorrow!**
